@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+</style>
+    <title>Mi CV - Landing Page</title>
+    <link rel="stylesheet" href="./Style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <details class="accordion-nav">
+                <summary class="nav-link">Menú</summary>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#linktree" class="nav-link">Mis Redes</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </details>
+        </nav>
+    </header>
+
+    <section id="inicio" class="section profile-section">
+        <div class="profile-container">
+            <img src="WhatsApp Image 2025-08-27 at 5.39.52 PM.jpeg" alt="Tu Foto de Perfil" class="profile-photo">
+            <h1 class="profile-name">Thomas Jaraba</h1>
+            <p class="profile-summary">
+                Estudiante de grado 11° en la I.E. CASD JOSÉ PRUDENCIO PADILLA de la especialidad de mecánica. Me gusta hacer deporte, jugar videojuegos, salir, compartir con mis amigos.
+            </p>
+            <div class="contact-info">
+                <p><strong>Correo:</strong><a href="mailto:thomasjaraba2008@gmail.com">thomasjaraba2008@gmail.com</a></p>
+                <p><strong>Teléfono:</strong><a href="http://wa.me/+57 320 9052878" target="_blank" rel="noopener noreferrer">+57 320 9052878</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Estudios y Experiencia</h2>
+        <div class="section-content">
+            <h3>Estudios Realizados</h3>
+            <ul class="list">
+                <li>
+                    <h4>Graduación de 5° | Santa Cecilia </h4>
+                    <p>Graduación de 5° | Año de Finalización: 2019</p>
+                    <P>Descripción: Reforcé lo básico en lectura, escritura y ciencias. También aprendí a ser más responsable, trabajar en equipo.</P>
+                </li>
+                <li>
+                    <h4>Diploma de certificación para trabajo | Unitec</h4>
+                    <p>Diploma de certificación para trabajo | Año de Finalización: 2025</p>
+                    <p>Descripción: Me sirvió para entender la importancia de la seguridad, el orden y la responsabilidad al momento de trabajar.</p>
+                </li>
+            </ul>
+
+            <h3>Experiencia Laboral</h3>
+            <ul class="list">
+                <li>
+                    <h4>Soldadura | especialidad </h4>
+                    <p>Enero 2024 - Diciembre 2025 <br>Descripción: Desarrollé habilidades de precisión, concentración y manejo de herramientas especializadas.</p>
+                </li>
+                <li>
+                    <h4>Pintor | Proyectos Personales y especialidad</h4>
+                    <p>Enero 2024 - Presente <br>Descripción: aprendí a preparar superficies metálicas y aplicar recubrimientos de protección y acabado, desarrollé habilidades en el uso de herramientas de aplicación</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section skills-section">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>Habilidades Técnicas</h3>
+                <ul class="list-inline">
+                    <li>Soldar</li>
+                    <li>Deporte</li>
+                    <li>Manejos básicos de estudio</li>
+                    <li>Uso de herramientas digitales</li>
+                    <li>Manejo de normas de seguridad</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Habilidades Blandas</h3>
+                <ul class="list-inline">
+                    <li>Trabajo en Equipo</li>
+                    <li>Resiliencia</li>
+                    <li>Responsabilidad</li>
+                    <li>Adaptabilidad</li>
+                    <li>Atención al cliente</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="linktree" class="section linktree-section">
+        <h2 class="section-title">Mis Redes y Proyectos</h2>
+        <div class="linktree-container">
+            <img src="WhatsApp Image 2025-08-27 at 5.39.52 PM.jpeg" alt="Tu Foto de Perfil" class="profile-photo">
+            <a href="https://www.tiktok.com/@ktigkkl?lang=es" target="_blank" class="linktree-link"><strong>tiktok</strong></a>
+            <a href="https://www.instagram.com/007_thj?igsh=MWU4cHR0Y2s2Z2Y3Yw==" target="_blank" class="linktree-link"><strong>Instagram</strong></a>
+            <a href="https://www.facebook.com/share/16tMa3bt6H/" target="_blank" class="linktree-link"><strong>Facebook</strong></a>
+            </div>
+    </section>
+
+    <section id="contacto" class="section contact-section">
+        <h2 class="section-title">Contáctame</h2>
+        <form action="https://formspree.io/f/tu-email-de-formspree" method="POST" class="contact-form">
+            <input type="text" name="nombre" placeholder="Tu Nombre" required>
+            <input type="email" name="_replyto" placeholder="Tu Correo Electrónico" required>
+            <textarea name="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+            <button type="submit" class="submit-button">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Elias Vance <br> Todos los derechos reservados.</p>
+        <p>Desde el ❤️ del CASD para todo el mundo</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
